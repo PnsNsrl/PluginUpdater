@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "githubMirrors": [
+    "https://gh-proxy.com/",
+    "https://ghfast.top/"
+  ],
+  "hide": [
+    "DiscordVoiceBridge"
+  ],
+  "ownDirs": [
+    "C:\\Works\\plugins"
+  ],
+  "plugins": [
+    {
+      "plugin": "Essentials",
+      "github": "EssentialsX/Essentials",
+      "asset": "^EssentialsX-\\d.*\\.jar$",
+      "modrinth": "essentialsx"
+    },
+    {
+      "plugin": "EssentialsChat",
+      "github": "EssentialsX/Essentials",
+      "asset": "^EssentialsXChat-.*\\.jar$",
+      "modrinth": "essentialsx"
+    },
+    {
+      "plugin": "EssentialsSpawn",
+      "github": "EssentialsX/Essentials",
+      "asset": "^EssentialsXSpawn-.*\\.jar$",
+      "modrinth": "essentialsx"
+    },
+    {
+      "plugin": "LuckPerms",
+      "modrinth": "luckperms"
+    },
+    {
+      "plugin": "packetevents",
+      "github": "retrooper/packetevents",
+      "asset": "^packetevents-spigot-.*\\.jar$",
+      "modrinth": "packetevents"
+    },
+    {
+      "plugin": "TAB",
+      "github": "NEZNAMY/TAB",
+      "asset": "^TAB\\.v[\\d\\.]+\\.jar$"
+    },
+    {
+      "plugin": "SkinsRestorer",
+      "modrinth": "skinsrestorer"
+    },
+    {
+      "plugin": "PlaceholderAPI",
+      "github": "PlaceholderAPI/PlaceholderAPI",
+      "asset": "^PlaceholderAPI-.*\\.jar$",
+      "modrinth": "placeholderapi"
+    },
+    {
+      "plugin": "GSit",
+      "modrinth": "gsit"
+    },
+    {
+      "plugin": "ImageFrame",
+      "modrinth": "imageframe"
+    },
+    {
+      "plugin": "PlugManX",
+      "modrinth": "plugmanx"
+    },
+    {
+      "plugin": "emotecraft",
+      "modrinth": "emotecraft"
+    },
+    {
+      "plugin": "PlasmoVoice",
+      "github": "plasmoapp/plasmo-voice",
+      "asset": "^PlasmoVoice-Paper-.*\\.jar$",
+      "modrinth": "plasmo-voice"
+    },
+    {
+      "plugin": "pv-addon-discs",
+      "modrinth": "pv-addon-discs"
+    },
+    {
+      "plugin": "pv-addon-groups",
+      "modrinth": "pv-addon-groups"
+    },
+    {
+      "plugin": "pv-addon-lavaplayer-lib",
+      "modrinth": "pv-addon-lavaplayer-lib"
+    },
+    {
+      "plugin": "pv-addon-sculk",
+      "modrinth": "pv-addon-sculk"
+    },
+    {
+      "plugin": "CoreProtect",
+      "modrinth": "coreprotect"
+    },
+    {
+      "plugin": "LibsDisguises",
+      "github": "libraryaddict/LibsDisguises",
+      "asset": "^LibsDisguises-.*\\.jar$",
+      "assetExclude": "(?i)premium|sources|javadoc"
+    },
+    {
+      "plugin": "Vault",
+      "github": "MilkBowl/Vault",
+      "asset": "^Vault\\.jar$"
+    },
+    {
+      "plugin": "SimplePlayerFreeze",
+      "github": "Simplexity-Development/SimplePlayerFreeze",
+      "asset": "^SimplePlayerFreeze-.*\\.jar$"
+    },
+    {
+      "plugin": "LeashPlayers",
+      "modrinth": "leashplayers"
+    },
+    {
+      "plugin": "ChatColor2"
+    },
+    {
+      "plugin": "SaplingOptimizer",
+      "rawJar": "https://raw.githubusercontent.com/SydIsADev/SaplingOptimizer/main/SaplingOptimizer.jar"
+    },
+    {
+      "plugin": "rlogin",
+      "modrinth": "rlogin"
+    },
+    {
+      "plugin": "TelegramLogger",
+      "github": "LazizbekDeveloper/TelegramLogger",
+      "asset": "^TelegramLogger-.*\\.jar$",
+      "modrinth": "telegramlogger"
+    }
+  ]
+}
