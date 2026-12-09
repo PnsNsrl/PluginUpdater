@@ -8,7 +8,7 @@
 
 ## 📦 Установка
 
-1. Скачайте `PluginUpdater.zip` из **Releases**.
+1. Скачайте `PluginUpdater.zip` из [**Releases**](https://github.com/PnsNsrl/PluginUpdater/releases/tag/v1.0).
 2. Распакуйте содержимое в любую папку (например `C:\PluginUpdater`). Рядом должны лежать `plugins.registry.json` и `spigot-links.json`.
 
 Требования: Windows, `git.exe` в `PATH`, `curl.exe` (встроен в Windows 10/11), .NET Framework 4.x.
