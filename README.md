@@ -36,7 +36,7 @@
     [OK]         LuckPerms        5.5.85
     [UPDATE]     GSit             3.7.0 -> 3.8.0
     [MANUAL]     SaplingOptimizer 1.0.0 -> 1.21+
-    [SKIP]       WalkingGenerates 1.1             (нет источника)
+    [SKIP]       Shenanigans      1.1             (нет источника)
 ```
 
 Итог выводится по центру, разными цветами:
